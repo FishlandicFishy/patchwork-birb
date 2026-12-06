@@ -13,25 +13,26 @@ Game ideas have been permanently borrowed from numerous sources, including preex
 from the *Become a Board Game Designer* programme.
 
 ## Prerequisites
-* A computer, defined as any device that fulfills the Turing Machine definition,
+* A computer, defined as any device that is Turing-complete,
   with the below software installed or readily available:
   * Any text editor.
   * A random number generator.
-* A full collection of dice from d1 to d100 with at least one each.
+* A full physical collection of dice from d1 to d100 with at least one each.
+  Note that digital representations are considered to be non-standard.
 * A digital camera that captures in at least 4K resolution, at a rate of at least 2048 FPS.
-* A tabletop game designing kit with its full set of cards.
-* A few tables and partitions.
+* A tabletop game designing kit containing a box and a full set of cards, with the corresponding number of card sleeves. Inclusion of the four coloured pawns is optional.
+* A few tables and partitions, based on the number of players.
 * A substantial amount of pens and sheets of paper.
-* A working printer deemed as non-scam, as a substantial amount of documents is to be scanned.
+* A working printer deemed as non-scam, as a substantial amount of documents is to be scanned and printed.
   * HP printers are NOT recommended.
-  * Printers requiring magenta ink are NOT recommended.
+  * For grayscale documents, printers requiring magenta ink are NOT recommended.
 * Optionally a fursuit, preferably one of a fox.
 
 ### Regarding "Standard" Editions
 
-A "standard" edition of `patchworkBirb` is defined as a purchasable "blind box" containing one of each type of card. These boxes are considered collectibles ~~on par with "Ancient Egypt" "IP" "blind boxes".~~
+A "standard" edition of `patchworkBirb` is defined as a purchasable "blind box" containing one of each type of card. These boxes are considered collectibles ~~on par with "Ancient Egypt" "IP" "blind boxes".~~ Moreover, a "standard" game must contain only one die randomly chosen from d1 to d100.
 
-Any functioning "standard" game of `patchworkBirb` must constitute multiple purchases of the same box.
+Any functioning "standard" game of `patchworkBirb` must therefore constitute multiple purchases of the same box.
 
 While gameplay utilising "non-standard" copies remains acceptable, this is not officially endorsed.
 
